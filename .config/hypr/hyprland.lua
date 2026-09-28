@@ -396,7 +396,7 @@ hl.window_rule({
 
 hl.window_rule({
     name = "opaque-minecraft",
-    match = { class = "^(Minecraft.*)$" },
+    match = { title = "^(Minecraft.*)$" },
     opaque = true
 })
 
