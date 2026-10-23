@@ -278,6 +278,20 @@ hl.bind(mainMod .. " + F", hl.dsp.exec_cmd(browser))
 hl.bind(mainMod .. " + ALT_L", hl.dsp.exec_cmd(task))
 hl.bind(mainMod .. " + L", hl.dsp.exec_cmd(amp))
 
+-- toggle opacity
+local opacity_rule = hl.window_rule({
+	--match = { class = ".*" }, --for globally toggling
+	match = { focus = true },   --for focused window
+	opaque = true,
+	--opacity = "1.0 0.6 1.0",  --(active/inactive/fullscreen opacity)
+})
+
+hl.bind("SUPER + o", function()
+    opacity_rule:set_enabled(not opacity_rule:is_enabled()) 
+end)
+
+
+
 -- Move windows
 hl.bind(mainMod .. " + A", hl.dsp.window.move({ direction = "left" }))
 hl.bind(mainMod .. " + S", hl.dsp.window.move({ direction = "down" }))
