@@ -28,10 +28,31 @@
 ------------------
 
 hl.monitor({
-    output   = "",
+    output   = "eDP-1",
     mode     = "preferred",
-    position = "auto",
+    position = "0x0",
     scale    = "1",
+})
+
+hl.monitor({
+    output   = "DP-9",
+    mode     = "preferred",
+    position = "1920x0",
+    scale    = "1",
+})
+
+hl.monitor({
+    output   = "DP-10",
+    mode     = "preferred",
+    position = "3840x0",
+    scale    = "1",
+})
+
+hl.monitor({
+    output   = "DP-11",
+    mode     = "preferred",
+    position = "5760x-840",
+    transform = 3,
 })
 
 ---------------------
